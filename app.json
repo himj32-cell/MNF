@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "우다다",
+    "slug": "udada",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#7C4DFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.woofsper.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#7C4DFF"
+      },
+      "package": "com.woofsper.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+        "expo-router",
+        "expo-image-picker",
+        [
+          "expo-av",
+          {
+            "microphonePermission": "Allow Woofsper to access your microphone to analyze pet sounds."
+          }
+        ]
+    ],
+    "extra": {
+      "geminiApiKey": "AIzaSyDkwDyAZ4DeISbHfWeVdLNyT3KTZ8I8sC4",
+      "firebaseApiKey": "AIzaSyBw-75Y1vO7k0e0-3s2-6-1-1-1"
+    }
+  }
+}

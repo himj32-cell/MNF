@@ -1,0 +1,41 @@
+[    1634ms] [WARNING] [expo-av]: Expo AV has been deprecated and will be removed in SDK 54. Use the `expo-audio` and `expo-video` packages to replace the required functionality. @ https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:19792
+[    9725ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=AIzaSyC4t_wWNDupsOp_hQuMkOPU7QCBrJhzGJY:0
+[    9726ms] [ERROR] Error saving pet data: FirebaseError: Firebase: Error (auth/configuration-not-found).
+    at M (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:14918:735)
+    at R (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:14918:31)
+    at X (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15030:1307)
+    at async Q (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15030:1454)
+    at async cn (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15754:250)
+    at async P (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:20056:739) @ https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:20055
+[   29591ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=AIzaSyC4t_wWNDupsOp_hQuMkOPU7QCBrJhzGJY:0
+[   29591ms] [ERROR] Error saving pet data: FirebaseError: Firebase: Error (auth/configuration-not-found).
+    at M (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:14918:735)
+    at R (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:14918:31)
+    at X (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15030:1307)
+    at async Q (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15030:1454)
+    at async cn (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15754:250)
+    at async P (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:20056:739) @ https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:20055
+[   31640ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=AIzaSyC4t_wWNDupsOp_hQuMkOPU7QCBrJhzGJY:0
+[   31644ms] [ERROR] Error saving pet data: FirebaseError: Firebase: Error (auth/configuration-not-found).
+    at M (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:14918:735)
+    at R (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:14918:31)
+    at X (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15030:1307)
+    at async Q (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15030:1454)
+    at async cn (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15754:250)
+    at async P (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:20056:739) @ https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:20055
+[   32407ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=AIzaSyC4t_wWNDupsOp_hQuMkOPU7QCBrJhzGJY:0
+[   32408ms] [ERROR] Error saving pet data: FirebaseError: Firebase: Error (auth/configuration-not-found).
+    at M (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:14918:735)
+    at R (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:14918:31)
+    at X (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15030:1307)
+    at async Q (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15030:1454)
+    at async cn (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15754:250)
+    at async P (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:20056:739) @ https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:20055
+[   33088ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=AIzaSyC4t_wWNDupsOp_hQuMkOPU7QCBrJhzGJY:0
+[   33088ms] [ERROR] Error saving pet data: FirebaseError: Firebase: Error (auth/configuration-not-found).
+    at M (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:14918:735)
+    at R (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:14918:31)
+    at X (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15030:1307)
+    at async Q (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15030:1454)
+    at async cn (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:15754:250)
+    at async P (https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:20056:739) @ https://woofsper-master-ax8z.web.app/_expo/static/js/web/index-c52d0f793905f1b3273291973e172fd2.js:20055
