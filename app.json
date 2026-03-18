@@ -21,11 +21,7 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#7C4DFF"
       },
-      "package": "com.woofsper.app",
-      "permissions": [
-        "android.permission.RECORD_AUDIO",
-        "android.permission.MODIFY_AUDIO_SETTINGS"
-      ]
+      "package": "com.woofsper.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
