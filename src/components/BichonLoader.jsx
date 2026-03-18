@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { View, Animated, Easing, Image, StyleSheet } from 'react-native';
 
-const BICHON_ICON = require('../../assets/bichon-icon.png');
+const BICHON_ICON = require('../../assets/bichon.png');
 
 export default function BichonLoader({ size = 50 }) {
   const rotateAnim = useRef(new Animated.Value(0)).current;
