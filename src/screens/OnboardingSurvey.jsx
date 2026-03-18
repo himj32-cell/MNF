@@ -5,7 +5,7 @@ import { ArrowRight, PawPrint, Camera, Check, ChevronLeft } from 'lucide-react-n
 import * as ImagePicker from 'expo-image-picker';
 import BichonLoader from '../components/BichonLoader';
 
-const BICHON_ICON = require('../../assets/bichon-icon.png');
+const BICHON_ICON = require('../../assets/bichon.png');
 
 import { auth, db, storage } from '../config/firebase';
 import { doc, setDoc } from 'firebase/firestore';

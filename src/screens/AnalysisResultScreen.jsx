@@ -8,7 +8,7 @@ import { collection, addDoc, serverTimestamp, doc, updateDoc, increment, getDoc 
 
 import BichonLoader from '../components/BichonLoader';
 
-const BICHON_ICON = require('../../assets/bichon-icon.png');
+const BICHON_ICON = require('../../assets/bichon.png');
 const DEFAULT_IMAGE = BICHON_ICON;
 // Removed 'strange' retriever image placeholder.
 

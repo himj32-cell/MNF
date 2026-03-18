@@ -8,7 +8,7 @@ import { Heart, MessageCircle, Share2, Send, X, Sparkles } from 'lucide-react-na
 import { formatTimeAgo } from '../utils/timeAgo';
 import BichonLoader from '../components/BichonLoader';
 
-const BICHON_ICON = require('../../assets/bichon-icon.png');
+const BICHON_ICON = require('../../assets/bichon.png');
 
 const { width } = Dimensions.get('window');
 

@@ -4,7 +4,7 @@ import { COLORS, SPACING, RADIUS, SHADOW } from '../constants/theme';
 import { Camera, Check, X, ChevronRight } from 'lucide-react-native';
 import BichonLoader from '../components/BichonLoader';
 
-const BICHON_ICON = require('../../assets/bichon-icon.png');
+const BICHON_ICON = require('../../assets/bichon.png');
 import * as ImagePicker from 'expo-image-picker';
 import { db, auth, storage } from '../config/firebase';
 import { doc, getDoc, updateDoc } from 'firebase/firestore';

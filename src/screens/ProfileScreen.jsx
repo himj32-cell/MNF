@@ -15,7 +15,7 @@ import { formatTimeAgo } from '../utils/timeAgo';
 
 const { width } = Dimensions.get('window');
 
-const BICHON_ICON = require('../../assets/bichon-icon.png');
+const BICHON_ICON = require('../../assets/bichon.png');
 const TopStat = ({ label, value }) => (
     <View style={styles.topStatItem}>
         <Text style={styles.topStatValue}>{value}</Text>

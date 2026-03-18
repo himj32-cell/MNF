@@ -11,7 +11,7 @@ import { ref, uploadBytes, getDownloadURL } from 'firebase/storage';
 import { doc, getDoc, updateDoc, serverTimestamp } from 'firebase/firestore';
 import BichonLoader from '../components/BichonLoader';
 
-const BICHON_ICON = require('../../assets/bichon-icon.png');
+const BICHON_ICON = require('../../assets/bichon.png');
 const DEFAULT_IMAGE = BICHON_ICON; 
 
 export default function UploadScreen({ navigation }) {
