@@ -1,0 +1,82 @@
+﻿
+> Configure project :app
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :capacitor-cordova-android-plugins
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: C:\Users\hello\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 5C:17:C6:4F:69:61:07:C3:61:BE:E8:6A:02:C9:FA:9A
+SHA1: 3E:5B:CA:E9:3C:13:89:3C:C8:14:4E:98:2E:A8:54:29:4C:21:55:7D
+SHA-256: 49:E0:28:47:F9:CC:FD:44:64:EF:59:20:E3:19:0E:A3:CE:4A:45:6E:B1:63:34:91:80:44:7F:9D:4E:0E:12:E4
+Valid until: 2054??9??24??紐⑹슂??
+----------
+Variant: release
+Config: release
+Store: C:\Users\hello\.gemini\antigravity\scratch\PetTranslator\web\android\new-release.keystore
+Alias: moongnyangfit
+MD5: C7:26:15:BC:90:54:2C:9E:98:B0:32:4D:E6:BD:77:A7
+SHA1: 16:01:0B:3D:CD:A5:09:06:5F:64:87:3E:0B:AE:3F:B6:35:AA:36:22
+SHA-256: C3:70:34:E5:0C:07:F6:DB:C1:9F:22:D7:FD:C2:0D:80:66:A6:AF:CB:75:7C:11:7E:D3:AA:F1:2D:10:14:F9:80
+Valid until: 2053??8??17???쇱슂??
+----------
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\hello\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 5C:17:C6:4F:69:61:07:C3:61:BE:E8:6A:02:C9:FA:9A
+SHA1: 3E:5B:CA:E9:3C:13:89:3C:C8:14:4E:98:2E:A8:54:29:4C:21:55:7D
+SHA-256: 49:E0:28:47:F9:CC:FD:44:64:EF:59:20:E3:19:0E:A3:CE:4A:45:6E:B1:63:34:91:80:44:7F:9D:4E:0E:12:E4
+Valid until: 2054??9??24??紐⑹슂??
+----------
+
+> Task :capacitor-android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\hello\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 5C:17:C6:4F:69:61:07:C3:61:BE:E8:6A:02:C9:FA:9A
+SHA1: 3E:5B:CA:E9:3C:13:89:3C:C8:14:4E:98:2E:A8:54:29:4C:21:55:7D
+SHA-256: 49:E0:28:47:F9:CC:FD:44:64:EF:59:20:E3:19:0E:A3:CE:4A:45:6E:B1:63:34:91:80:44:7F:9D:4E:0E:12:E4
+Valid until: 2054??9??24??紐⑹슂??
+----------
+
+> Task :capacitor-cordova-android-plugins:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\hello\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 5C:17:C6:4F:69:61:07:C3:61:BE:E8:6A:02:C9:FA:9A
+SHA1: 3E:5B:CA:E9:3C:13:89:3C:C8:14:4E:98:2E:A8:54:29:4C:21:55:7D
+SHA-256: 49:E0:28:47:F9:CC:FD:44:64:EF:59:20:E3:19:0E:A3:CE:4A:45:6E:B1:63:34:91:80:44:7F:9D:4E:0E:12:E4
+Valid until: 2054??9??24??紐⑹슂??
+----------
+
+> Task :capacitor-firebase-authentication:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\hello\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 5C:17:C6:4F:69:61:07:C3:61:BE:E8:6A:02:C9:FA:9A
+SHA1: 3E:5B:CA:E9:3C:13:89:3C:C8:14:4E:98:2E:A8:54:29:4C:21:55:7D
+SHA-256: 49:E0:28:47:F9:CC:FD:44:64:EF:59:20:E3:19:0E:A3:CE:4A:45:6E:B1:63:34:91:80:44:7F:9D:4E:0E:12:E4
+Valid until: 2054??9??24??紐⑹슂??
+----------
+
+> Task :capgo-native-purchases:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\hello\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 5C:17:C6:4F:69:61:07:C3:61:BE:E8:6A:02:C9:FA:9A
+SHA1: 3E:5B:CA:E9:3C:13:89:3C:C8:14:4E:98:2E:A8:54:29:4C:21:55:7D
+SHA-256: 49:E0:28:47:F9:CC:FD:44:64:EF:59:20:E3:19:0E:A3:CE:4A:45:6E:B1:63:34:91:80:44:7F:9D:4E:0E:12:E4
+Valid until: 2054??9??24??紐⑹슂??
+----------
+
+BUILD SUCCESSFUL in 1s
+5 actionable tasks: 5 executed

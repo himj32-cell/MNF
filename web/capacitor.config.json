@@ -1,0 +1,14 @@
+{
+  "appId": "com.moongnyangfit.app",
+  "appName": "뭉냥핏",
+  "webDir": "dist",
+  "plugins": {
+    "FirebaseAuthentication": {
+      "skipNativeAuth": false,
+      "providers": ["google.com", "apple.com"],
+      "google": {
+        "webClientId": "853051557319-03g3mklgp3u9dsbdeedr9pmjiqqffrb6.apps.googleusercontent.com"
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+
+# fix_all.py - Fix all broken Korean strings in Profile.jsx by line number
+
+fixes = {
+    280: "        <h2 style={{ fontSize: '24px', fontWeight: '900' }}>{pet.name || '우리 아이 이름'}</h2>",
+    282: "          {pet.type} · {pet.breed} · {pet.gender}",
+    286: "            🎂 {pet.birthDate.split('-')[0]}년 {pet.birthDate.split('-')[1]}월 {pet.birthDate.split('-')[2]}일생",
+    299: "          )) || <span style={{ color: '#DDD', fontSize: '12px' }}>아직 성향이 등록되지 않았어요.</span>}",
+    307: "                <span style={{ fontSize: '12px', fontWeight: 'bold', color: 'var(--text)', display: 'block', marginBottom: '2px' }}>",
+    311: '                  <span style={{ fontSize: "14px", fontWeight: "900" }}>마음 온도가 올라가기까지 {Math.max(0, (pet.level || 1) * 100 - (pet.xp || 0))} XP</span>',
+    328: "          <StatItem label=\"번역\" value={stats.translationCount || 0} />",
+    329: "          <StatItem label=\"좋아요\" value={stats.likesCount || 0} />",
+    330: "          <StatItem label=\"조회수\" value={stats.viewCount || 0} />",
+    349: "          <h4 style={{ margin: '0 0 6px', fontSize: '15px', fontWeight: '900' }}>현재 게스트로 이용 중이에요!</h4>",
+    351: "            기록을 안전하게 보관하고 싶다면<br/>소셜 계정에 연동해 주세요 🐾",
+    379: "              <h3 style={{ fontSize: '15px', fontWeight: '900', color: '#444', margin: '0 0 4px' }}>",
+    380: "                프로필 완성도 <span style={{ color: 'var(--primary)' }}>{completionRate}%</span>",
+    382: "              <p style={{ fontSize: '12px', color: 'var(--text-secondary)', margin: 0 }}>",
+    383: "                프로필을 완성하고 번역 정확도를 높여보세요!",
+    390: "                입력하기",
+    410: "            <h3 style={{ fontSize: '15px', fontWeight: '900', color: '#444', margin: 0 }}>",
+    411: "              나만 보는 비밀 수첩",
+    426: "            <InfoCard icon={<Activity size={12} />} label=\"컨디션\" value={pet.healthTags?.join(', ') || '양호해요'} />",
+    427: "            <InfoCard icon={<Home size={12} />} label=\"거주환경\" value={pet.environment || '실내'} />",
+    428: "            <InfoCard icon={<Info size={12} />} label=\"중성화\" value={pet.neutered || '미료'} />",
+    431: "            <div style={{ fontSize: '12px', fontWeight: 'bold', color: 'var(--text-secondary)', marginBottom: '4px' }}>알레르기 정보</div>",
+    432: "            <div style={{ fontSize: '13px', fontWeight: '900', color: 'var(--text)', marginBottom: '12px' }}>{pet.allergies || '없음'}</div>",
+    434: "            <div style={{ fontSize: '12px', fontWeight: 'bold', color: 'var(--text-secondary)', marginBottom: '4px' }}>접종 이력</div>",
+    435: "            <div style={{ fontSize: '13px', fontWeight: '900', color: 'var(--text)', marginBottom: '12px' }}>{pet.vaccines || '기록 없음'}</div>",
+    437: "            <div style={{ fontSize: '12px', fontWeight: 'bold', color: 'var(--text-secondary)', marginBottom: '4px' }}>과거 병력 및 수술 이력</div>",
+    438: "            <div style={{ fontSize: '13px', fontWeight: '900', color: 'var(--text)' }}>{pet.pastIllnesses || '기록 없음'}</div>",
+    447: "          <h3 style={{ fontSize: '16px', fontWeight: '900', margin: 0 }}>🏅 칭호 도감</h3>",
+    472: "                  {isUnlocked ? '🌟' : '🔒'}",
+    475: "                  {isUnlocked ? t.title : '???'}",
+    478: "                  마음 온도 {t.level}단계",
+    489: "        <h3 style={{ fontSize: '16px', fontWeight: 'bold' }}>추억 보관함</h3>",
+    515: "            아직 저장된 추억이 없어요",
+    536: "              <span style={{ fontWeight: 'bold' }}>기록 상세보기</span>",
+    583: "            <MenuItem label=\"로그아웃\" color=\"#FF3B30\" onClick={() => auth.signOut()} />",
+    584: "",
+    587: "              <p style={{ fontSize: '11px', color: '#BBB' }}>",
+    588: "                문의: support@moongnyangfit.com | 뭉냥핏 Team",
+    621: "                  <h3 style={{ fontSize: '22px', fontWeight: '900', margin: '0 0 8px' }}>",
+    622: "                    {pet?.favoriteSnack ? `${pet.favoriteSnack}를` : ''}우츄 채우기 <img src=\"/img_woochu.png\" style={{ width: \"24px\", height: \"24px\", verticalAlign: \"bottom\" }} />",
+    623: "                  </h3>",
+    783: "                    {loading ? <Sparkles className=\"spinning\" size={20} /> : '우츄 채우기'}",
+    821: "                <h2 style={{ fontSize: '20px', fontWeight: '900' }}>기록 수정하기</h2>",
+    828: "                  <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>아이 이름</label>",
+    838: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>아이 종류</label>",
+    844: "                      <option value=\"강아지\">강아지</option>",
+    845: "                      <option value=\"고양이\">고양이</option>",
+    849: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>생년월일</label>",
+    860: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>품종</label>",
+    866: "                      <option value=\"\">품종 선택</option>",
+    867: "                      {(editData.type === '고양이' ? CAT_BREEDS : DOG_BREEDS).map(b => (",
+    873: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>성별</label>",
+    875: "                      value={editData.gender || '남아'} onChange={e => setEditData({...editData, gender: e.target.value})}",
+    878: "                      <option value=\"남아\">남아</option>",
+    879: "                      <option value=\"여아\">여아</option>",
+    880: "                      <option value=\"모름\">모름</option>",
+    884: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>몸무게(kg)</label>",
+    890: "                      placeholder=\"예: 5.2\"",
+    895: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>좋아하는 간식</label>",
+    899: "                      placeholder=\"예: 치킨 가슴살, 고구마\"",
+    907: "                  <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '12px', display: 'block' }}>아이의 성향 (다중 선택)</label>",
+    909: "                    {(editData.type === '고양이' ? CAT_PERSONALITIES : DOG_PERSONALITIES).map(tag => {",
+    929: "                  <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '12px', display: 'block' }}>건강 상태</label>",
+    949: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>생활 환경</label>",
+    951: "                      value={editData.environment || '실내'} onChange={e => setEditData({...editData, environment: e.target.value})}",
+    958: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>중성화 여부</label>",
+    960: "                      {['예', '아니요'].map(opt => (",
+    979: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>알레르기 정보</label>",
+    983: "                      placeholder=\"예: 닭고기, 집먼지 진드기\"",
+    988: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>접종 이력</label>",
+    992: "                      placeholder=\"예: 종합백신, 광견병\"",
+    997: "                    <label style={{ fontSize: '13px', fontWeight: '800', color: 'var(--text)', marginBottom: '8px', display: 'block' }}>과거 병력 및 수술 이력</label>",
+    1001: "                      placeholder=\"예: 슬개골 탈구 수술 (2022년)\"",
+    1014: "                   기록 저장하기 🐾",
+    1031: "        <p style={{ fontSize: '11px', color: '#999' }}>품종과 몸무게를 입력하면<br/>평균 체이지와 비교해드려요!</p>",
+    1040: "  const status = isNormal ? '정상' : (isUnder ? '저체중' : '과체중');",
+    1053: "          <span style={{ fontSize: '11px', color: 'var(--text-secondary)', fontWeight: 'bold' }}>{pet.breed} 평균 체중</span>",
+    1084: "        <span>가벼움</span>",
+    1085: "        <span style={{ color: '#4CAF50' }}>정상 구간</span>",
+    1086: "        <span>무거움</span>",
+    1109: "        <p style={{ fontSize: '14px', fontWeight: '900', color: '#666', marginBottom: '4px' }}>건강 데이터 모집 중</p>",
+    1124: "    if (s <= 3) return { label: '저체중', color: '#5AC8FA' };",
+    1125: "    if (s <= 5) return { label: '정상', color: '#4CD964' };",
+    1126: "    if (s <= 7) return { label: '과체중', color: '#FF9500' };",
+    1127: "    return { label: '비만', color: '#FF3B30' };",
+    1150: "            <span style={{ fontSize: '15px', fontWeight: '900', color: '#333' }}>AI 건강 분석 리포트</span>",
+    1191: "              <span style={{ fontSize: '13px', color: 'var(--text-secondary)', fontWeight: 'bold' }}>BCS 지수(최근 평균 {avgScore})</span>",
+    1197: "                <span style={{ fontSize: '12px', fontWeight: '900', color: 'var(--primary)' }}>AI 건강 코멘트</span>",
+}
+
+with open('src/Profile.jsx', 'r', encoding='utf-8') as f:
+    lines = f.readlines()
+
+for lineno, new_content in fixes.items():
+    idx = lineno - 1
+    if idx < len(lines):
+        # preserve line ending
+        ending = '\r\n' if lines[idx].endswith('\r\n') else '\n'
+        lines[idx] = new_content + ending
+
+with open('src/Profile.jsx', 'w', encoding='utf-8') as f:
+    f.writelines(lines)
+
+print(f'Fixed {len(fixes)} lines in Profile.jsx')

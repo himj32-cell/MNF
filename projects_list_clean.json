@@ -1,0 +1,38 @@
+﻿{
+  "status": "success",
+  "result": [
+    {
+      "projectId": "equickrent-industrial-v1",
+      "projectNumber": "504569802622",
+      "displayName": "EquickRent Industrial",
+      "name": "projects/equickrent-industrial-v1",
+      "resources": {
+        "hostingSite": "equickrent-industrial-v1"
+      },
+      "state": "ACTIVE",
+      "etag": "1_7fe23065-e260-456f-8786-dec4e342428b"
+    },
+    {
+      "projectId": "equickrent-vdm7",
+      "projectNumber": "639822762845",
+      "displayName": "equickrent",
+      "name": "projects/equickrent-vdm7",
+      "resources": {
+        "hostingSite": "equickrent-vdm7"
+      },
+      "state": "ACTIVE",
+      "etag": "1_13b43cb6-81b2-433e-917d-a294dab7ab6d"
+    },
+    {
+      "projectId": "udada-official-pet-2026",
+      "projectNumber": "560044679155",
+      "displayName": "UDADA-Official-Pet",
+      "name": "projects/udada-official-pet-2026",
+      "resources": {
+        "hostingSite": "udada-official-pet-2026"
+      },
+      "state": "ACTIVE",
+      "etag": "1_c5495c5f-d156-42c5-9228-377c75ef5873"
+    }
+  ]
+}

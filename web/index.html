@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#FF7EA3" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>뭉냥핏 - MoongNyangFit | 우리 아이의 마음을 읽는 펫 번역기</title>
+    <meta name="description" content="뭉냥핏은 강아지와 고양이의 행동을 인공지능으로 분석하여 숨겨진 마음을 기가막히게 번역해주는 서비스입니다. 반려동물 건강관리, 산책 및 사냥 활동 기록까지!" />
+    <meta name="keywords" content="강아지 번역기, 고양이 번역기, 펫 번역기, 반려견 행동 분석, 반려묘 행동 분석, 반려동물 건강관리, 강아지 산책 경로 맵" />
+    <meta name="author" content="MoongNyangFit" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://moongnyangfit.com/" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://moongnyangfit.com/" />
+    <meta property="og:title" content="뭉냥핏 - MoongNyangFit" />
+    <meta property="og:description" content="국내 최초 인공지능 기반 강아지/고양이 행동 번역 및 건강 관리 통합 플랫폼" />
+    <meta property="og:image" content="https://moongnyangfit.com/modern_pet_hero_1774226979497.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://moongnyangfit.com/" />
+    <meta property="twitter:title" content="뭉냥핏 - MoongNyangFit" />
+    <meta property="twitter:description" content="국내 최초 인공지능 기반 강아지/고양이 행동 번역 및 건강 관리 통합 플랫폼" />
+    <meta property="twitter:image" content="https://moongnyangfit.com/modern_pet_hero_1774226979497.png" />
+
+    <meta name="google-site-verification" content="e894Xtbt4Y0w2ElgSebVgtJoXJJMaBAptAeSwDsWzwk" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "뭉냥핏 MoongNyangFit",
+      "url": "https://moongnyangfit.com",
+      "description": "국내 최초 인공지능 기반 반려동물 행동 번역 및 건강 관리 플랫폼",
+      "inLanguage": "ko-KR",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://moongnyangfit.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "뭉냥핏 MoongNyangFit",
+      "url": "https://moongnyangfit.com",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "description": "강아지와 고양이의 행동을 AI로 분석하여 숨겨진 감정을 번역하고, 건강/산책/사냥 활동을 통합 관리하는 반려동물 케어 앱",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      }
+    }
+    </script>
+    
+    <!-- Leaflet Map SDK -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+
+    <!-- PortOne SDK -->
+    <script src="https://cdn.iamport.kr/v1/iamport.js"></script>
+    <script>
+      // Emergency Fallback: 이전 캐시된 버전에서 addLog를 찾지 못해 크래시되는 것을 방지
+      window.persistLog = function(msg) {
+        try {
+          const logs = JSON.parse(localStorage.getItem('udada_logs') || '[]');
+          const newLog = new Date().toLocaleTimeString() + ": " + msg;
+          localStorage.setItem('udada_logs', JSON.stringify([newLog, ...logs].slice(0, 20)));
+          console.log("PERSISTLOG(fallback):", newLog);
+        } catch (e) {}
+      };
+      window.addLog = window.persistLog; // 레거시 코드 호환성
+
+      // 캐시 버스터: 버전이 바뀌면 서비스 워커 해제 후 새로고침 (필요 시)
+      const APP_VERSION = '2.0.5';
+      if (localStorage.getItem('app_version') !== APP_VERSION) {
+        if ('serviceWorker' in navigator) {
+          navigator.serviceWorker.getRegistrations().then(registrations => {
+            for (let registration of registrations) registration.unregister();
+            localStorage.setItem('app_version', APP_VERSION);
+            console.log("New version detected, clearing SW and reloading...");
+            location.reload(true); // 강제 새로고침을 통해 이전 쿠키 및 CSP 정책 제거
+          });
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

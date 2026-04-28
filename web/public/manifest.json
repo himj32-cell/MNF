@@ -1,0 +1,21 @@
+﻿{
+  "name": "뭉냥핏 - MoongNyangFit",
+  "short_name": "뭉냥핏",
+  "description": "우리 아이 마음까지 읽어주는 반려동물 마음 번역 서비스",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF7EA3",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/svg+xml"
+    },
+    {
+        "src": "/icon.png",
+        "sizes": "192x192 512x512",
+        "type": "image/png"
+    }
+  ]
+}

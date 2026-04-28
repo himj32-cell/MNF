@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "853051557319",
+    "project_id": "moongnyangfit",
+    "storage_bucket": "moongnyangfit.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853051557319:android:cfd4eb399449bf643805e2",
+        "android_client_info": {
+          "package_name": "com.moongnyangfit.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "853051557319-45oqsl3a1lhi4lgirn6qa1pvkise8p4u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.moongnyangfit.app",
+            "certificate_hash": "3e5bcae93c13893cc8144e982ea85429a3ce4a45"
+          }
+        },
+        {
+          "client_id": "853051557319-so687pjhk3fg9c3lfo7gc41sf2aemumc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.moongnyangfit.app",
+            "certificate_hash": "16010b3dcda509065f64873e0bae3fb635aa3622"
+          }
+        },
+        {
+          "client_id": "853051557319-03g3mklgp3u9dsbdeedr9pmjiqqffrb6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCodn91wZiwWFtMEs_8Zyi5oH5RKOC69Qo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "853051557319-03g3mklgp3u9dsbdeedr9pmjiqqffrb6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

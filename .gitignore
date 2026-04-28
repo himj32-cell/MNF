@@ -39,3 +39,21 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Firebase
+.firebase/
+firebase-debug.log*
+
+# Playwright
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# Editor
+.vscode/
+.idea/
+
+# Custom
+web/dist/
+web/node_modules/
+functions/node_modules/

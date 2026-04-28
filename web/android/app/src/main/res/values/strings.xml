@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">뭉냥핏</string>
+    <string name="title_activity_main">뭉냥핏</string>
+    <string name="package_name">com.moongnyangfit.app</string>
+    <string name="custom_url_scheme">com.moongnyangfit.app</string>
+    <string name="default_web_client_id">853051557319-03g3mklgp3u9dsbdeedr9pmjiqqffrb6.apps.googleusercontent.com</string>
+</resources>
